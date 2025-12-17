@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>UK Falafel Directory</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="theme-light">
+  <header class="topbar">
+    <div>
+      <h1 id="pageTitle">UK Falafel Directory</h1>
+      <p id="pageSubtitle" class="subtitle">Search and filter falafel spots across the UK.</p>
+    </div>
+
+    <div class="top-actions">
+      <button id="langToggle" class="btn" type="button">العربية</button>
+      <button id="themeToggle" class="btn" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <div class="controls">
+        <input id="searchInput" class="input" type="text" placeholder="Search by name, city, area, notes...">
+        <select id="cityFilter" class="select">
+          <option value="all" id="allCitiesOption">All cities</option>
+        </select>
+      </div>
+
+      <ul id="results" class="list"></ul>
+    </section>
+
+    <aside class="panel guide">
+      <img src="falafel.jpeg" alt="Falafel guide image" class="guide-img">
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

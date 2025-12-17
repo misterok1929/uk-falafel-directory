@@ -1,0 +1,218 @@
+/* ========== RESET & BASE ========== */
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  /* Arabic font support */
+  body.lang-ar {
+    font-family: Tahoma, Arial, system-ui, sans-serif;
+  }
+  
+  /* ========== TOP BAR ========== */
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 22px 24px;
+  }
+  
+  .top-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  
+  h1 {
+    margin: 0;
+    font-size: 34px;
+  }
+  
+  .subtitle {
+    margin: 6px 0 0;
+    opacity: 0.9;
+  }
+  
+  /* ========== LAYOUT ========== */
+  .layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 18px;
+    padding: 0 24px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  /* ========== PANELS (GLASS EFFECT) ========== */
+  .panel {
+    border-radius: 16px;
+    padding: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  
+  /* ========== CONTROLS ========== */
+  .controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  
+  .input,
+  .select,
+  .btn {
+    border-radius: 12px;
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+  }
+  
+  .input,
+  .select {
+    min-width: 220px;
+  }
+  
+  .btn {
+    cursor: pointer;
+    font-weight: 800;
+  }
+  
+  /* ========== LIST & CARDS ========== */
+  .list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+  }
+  
+  .card {
+    border-radius: 14px;
+    padding: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    background: rgba(255, 255, 255, 0.75);
+  }
+  
+  .card-title {
+    margin: 0 0 6px;
+    font-size: 20px;
+    font-weight: 900;
+  }
+  
+  .meta {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    opacity: 0.9;
+  }
+  
+  .badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 800;
+    background: rgba(0, 0, 0, 0.08);
+  }
+  
+  .small {
+    margin: 8px 0 0;
+    opacity: 0.9;
+  }
+  
+  .card-actions {
+    margin-top: 10px;
+  }
+  
+  .link-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 9px 12px;
+    border-radius: 12px;
+    font-weight: 800;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    color: inherit;
+  }
+  
+  /* ========== GUIDE IMAGE ========== */
+  .guide-img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    display: block;
+  }
+  
+  /* ========== LIGHT MODE ========== */
+  body.theme-light {
+    background-color: #c9f7c7; /* light green */
+    color: #0b1220;
+  }
+  
+  /* ========== DARK MODE ========== */
+  body.theme-dark {
+    background-color: #0b3d1a; /* forest green */
+    color: #eef7ef;
+  }
+  
+  body.theme-dark .panel,
+  body.theme-dark .card {
+    background: rgba(0, 0, 0, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+  }
+  
+  body.theme-dark .input,
+  body.theme-dark .select {
+    background: rgba(0, 0, 0, 0.25);
+    color: #eef7ef;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  
+  body.theme-dark .btn {
+    background: rgba(255, 255, 255, 0.12);
+    color: #eef7ef;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  
+  body.theme-dark .badge {
+    background: rgba(255, 255, 255, 0.14);
+  }
+  
+  body.theme-dark .link-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+  }
+  
+  /* ========== RTL (ARABIC) SUPPORT ========== */
+  html[dir="rtl"] .topbar {
+    flex-direction: row-reverse;
+  }
+  
+  html[dir="rtl"] .top-actions {
+    justify-content: flex-start;
+  }
+  
+  html[dir="rtl"] .controls {
+    justify-content: flex-start;
+  }
+  
+  html[dir="rtl"] .meta {
+    justify-content: flex-start;
+  }
+  
+  /* ========== RESPONSIVE ========== */
+  @media (max-width: 900px) {
+    .layout {
+      grid-template-columns: 1fr;
+    }
+  }
